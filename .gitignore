@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Build output
+dist/
+
+# Blender
+*.blend1
+*.blend2
+*.blend@
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local preview renders (the README image lives in docs/images/)
+/preview.png

@@ -1,0 +1,16 @@
+schema_version = "1.0.0"
+
+id = "cylinder_models"
+version = "1.0.0"
+name = "Cylinder Models"
+tagline = "Add SasView-style hollow, core-shell and multi-shell cylinders"
+maintainer = "Yuhei Yamada"
+type = "add-on"
+website = "https://github.com/IndigoCarmine/Cylinders"
+
+tags = ["Add Mesh", "Modeling"]
+
+blender_version_min = "4.2.0"
+
+license = ["SPDX:GPL-3.0-or-later"]
+copyright = ["2026 Yuhei Yamada"]
